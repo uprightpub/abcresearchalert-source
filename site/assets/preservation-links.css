@@ -1,0 +1,50 @@
+/* Scoped to the Full text article sidebar; leaves all other buttons unchanged. */
+.full-text-title + a.button,
+.full-text-title ~ .certificate-download > a.button,
+.full-text-title ~ .zenodo-preservation > a.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 43px;
+  padding: 10px 12px;
+  margin: 0;
+  text-align: center;
+  line-height: 1.25;
+  border-radius: 4px;
+}
+.full-text-title + a.button { margin-bottom: 8px; }
+.full-text-title ~ .certificate-download,
+.full-text-title ~ .zenodo-preservation { margin: 0 0 8px; }
+.full-text-title ~ .zenodo-preservation > a.zenodo-button {
+  background: #d8efff;
+  border-color: #79b9e8;
+  color: #124e7a;
+  box-shadow: 0 1px 2px rgba(18,78,122,.08);
+}
+.full-text-title ~ .zenodo-preservation > a.zenodo-button:hover {
+  background: #bce4ff;
+  border-color: #4d9fd9;
+  color: #103e61;
+  text-decoration: none;
+}
+.full-text-title ~ .zenodo-preservation > a.zenodo-button:focus-visible {
+  outline: 2px solid #124e7a;
+  outline-offset: 2px;
+}
+
+/* Homepage and preservation policy: keep the existing rail and footer layout. */
+.zenodo-brand { display: inline-block; line-height: 0; }
+.zenodo-brand img { display: block; width: 110px; height: 40px; object-fit: contain; }
+.zenodo-home p { margin: 10px 0 8px; font-size: 13px; color: var(--muted); }
+.zenodo-archive-link { font-size: 13px; font-weight: 700; }
+.zenodo-footer { margin-top: 20px; }
+.zenodo-footer h3 { color: white; font-size: 17px; margin: 0 0 8px; }
+.zenodo-footer .zenodo-archive-link { color: #f4dbe1; }
+.zenodo-footer p { margin: 5px 0; }
+.zenodo-policy { scroll-margin-top: 16px; }
+.zenodo-policy .zenodo-brand { margin-bottom: 12px; }
+.zenodo-record-list { border: 1px solid var(--line); padding: 12px 15px; }
+.zenodo-record-list summary { cursor: pointer; color: var(--wine); font-weight: 700; }
+.zenodo-record-list ul { padding-left: 22px; margin: 12px 0 0; }

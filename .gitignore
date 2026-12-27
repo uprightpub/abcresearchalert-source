@@ -1,0 +1,13 @@
+*.pdf
+*.zip
+*.sql.gz
+.env
+.env.*
+*.pem
+*.key
+*.sqlite*
+site/data/
+site/article/
+site/certificates/
+site/**/*.html
+__pycache__/
